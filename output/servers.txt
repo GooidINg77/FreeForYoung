@@ -1,6 +1,10 @@
-1. score=1710.0 | ping=136.4ms | real=3/3 | protocol=VLESS-TLS | endpoint=172.64.154.113:8443
-2. score=1710.0 | ping=138.2ms | real=3/3 | protocol=VLESS-TLS | endpoint=172.64.154.113:8443
-3. score=1710.0 | ping=175.8ms | real=3/3 | protocol=VLESS-TLS | endpoint=188.114.98.0:443
-4. score=1455.0 | ping=1053.5ms | real=3/3 | protocol=VLESS | endpoint=170.114.46.6:8080
-5. score=1263.45 | ping=1032.5ms | real=3/3 | protocol=VLESS | endpoint=170.114.46.6:8080
-6. score=1228.89 | ping=1027.0ms | real=3/3 | protocol=VLESS | endpoint=support.zoom.us:8080
+1. score=1760.0 | ping=74.0ms | real=3/3 | protocol=VLESS-TLS | endpoint=172.64.154.113:8443
+2. score=1760.0 | ping=75.2ms | real=3/3 | protocol=VLESS-TLS | endpoint=172.64.154.113:8443
+3. score=1740.0 | ping=85.6ms | real=3/3 | protocol=VLESS-TLS | endpoint=188.114.98.0:443
+4. score=1530.0 | ping=765.9ms | real=3/3 | protocol=VLESS | endpoint=support.zoom.us:8080
+5. score=1520.0 | ping=1157.9ms | real=3/3 | protocol=VLESS-TLS | endpoint=172.66.40.229:8443
+6. score=1500.0 | ping=1141.5ms | real=3/3 | protocol=VLESS-TLS | endpoint=188.42.89.7:8443
+7. score=1475.0 | ping=1481.9ms | real=3/3 | protocol=VLESS-TLS | endpoint=ws.dhafhdtjdti.site:2053
+8. score=1445.0 | ping=1429.7ms | real=3/3 | protocol=VLESS-TLS | endpoint=172.66.40.229:8443
+9. score=1425.0 | ping=1252.1ms | real=3/3 | protocol=VLESS | endpoint=188.114.99.137:80
+10. score=1376.0 | ping=776.3ms | real=3/3 | protocol=VLESS | endpoint=support.zoom.us:8080
