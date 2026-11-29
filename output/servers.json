@@ -2,8 +2,8 @@
   {
     "rank": 1,
     "protocol": "VLESS-TLS",
-    "uri": "vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@202.37.33.80:443?path=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&security=tls&alpn=http/1.1&encryption=none&host=freeceshi6.frii.site&type=ws&sni=freeceshi6.frii.site#NZ",
-    "ping": 131.3,
+    "uri": "vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@202.37.33.80:443?path=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=freeceshi6.frii.site&type=ws&allowInsecure=0&sni=freeceshi6.frii.site#NZ",
+    "ping": 129.0,
     "real_successes": 3,
     "real_attempts": 3,
     "real_success_rate": 1.0,
@@ -14,8 +14,8 @@
   {
     "rank": 2,
     "protocol": "VLESS-TLS",
-    "uri": "vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@202.37.33.80:443?path=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&security=tls&alpn=http/1.1&encryption=none&host=freeceshi6.frii.site&type=ws&sni=freeceshi6.frii.site#🔥Join+Telegram:@Farah_VPN🟣",
-    "ping": 136.5,
+    "uri": "vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@202.37.33.80:443?path=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&security=tls&alpn=http/1.1&encryption=none&host=freeceshi6.frii.site&type=ws&sni=freeceshi6.frii.site#@VPsave",
+    "ping": 135.3,
     "real_successes": 3,
     "real_attempts": 3,
     "real_success_rate": 1.0,
@@ -26,20 +26,8 @@
   {
     "rank": 3,
     "protocol": "VLESS-TLS",
-    "uri": "vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@104.26.12.54:443?path=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=freeceshi6.frii.site&type=ws&allowInsecure=0&sni=freeceshi6.frii.site#🔥Join+Telegram:@Farah_VPN🟣",
-    "ping": 153.7,
-    "real_successes": 3,
-    "real_attempts": 3,
-    "real_success_rate": 1.0,
-    "score": 1710.0,
-    "endpoint": "104.26.12.54:443",
-    "ip": "104.26.12.54"
-  },
-  {
-    "rank": 4,
-    "protocol": "VLESS-TLS",
-    "uri": "vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@172.64.154.113:8443?path=/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560&security=tls&encryption=none&insecure=0&host=freeceshi6.frii.site&fp=chrome&type=ws&allowInsecure=0&sni=freeceshi6.frii.site#Tel@V2rayng_Fast",
-    "ping": 153.8,
+    "uri": "vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@172.64.154.113:8443?path=/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2048&security=tls&encryption=none&insecure=0&host=freeceshi6.frii.site&type=ws&allowInsecure=0&sni=freeceshi6.frii.site#Tel@MARAMBASHI",
+    "ping": 167.9,
     "real_successes": 3,
     "real_attempts": 3,
     "real_success_rate": 1.0,
@@ -48,27 +36,63 @@
     "ip": "172.64.154.113"
   },
   {
-    "rank": 5,
+    "rank": 4,
     "protocol": "VLESS-TLS",
-    "uri": "vless://1acec266-04ee-4769-b96b-402358531dcb@104.17.70.206:8443?encryption=none&fp=firefox&host=highspeed.sahanwickramasinghe.com&security=tls&sni=highspeed.sahanwickramasinghe.com&type=ws#CA",
-    "ping": 1496.7,
+    "uri": "vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@172.64.154.211:443?path=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=freeceshi6.frii.site&type=ws&allowInsecure=0&sni=freeceshi6.frii.site#ᴛᴇʟᴇɢʀᴀᴍ",
+    "ping": 133.5,
     "real_successes": 3,
     "real_attempts": 3,
     "real_success_rate": 1.0,
-    "score": 1445.0,
-    "endpoint": "104.17.70.206:8443",
-    "ip": "104.17.70.206"
+    "score": 1690.0,
+    "endpoint": "172.64.154.211:443",
+    "ip": "172.64.154.211"
+  },
+  {
+    "rank": 5,
+    "protocol": "VLESS-TLS",
+    "uri": "vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@172.64.154.113:8443?path=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&insecure=0&host=freeceshi6.frii.site&fp=chrome&type=ws&allowInsecure=0&sni=freeceshi6.frii.site#🔥Join+Telegram:@Farah_VPN🟣",
+    "ping": 159.9,
+    "real_successes": 3,
+    "real_attempts": 3,
+    "real_success_rate": 1.0,
+    "score": 1690.0,
+    "endpoint": "172.64.154.113:8443",
+    "ip": "172.64.154.113"
   },
   {
     "rank": 6,
     "protocol": "VLESS-TLS",
-    "uri": "vless://55b3fd10-3658-40a2-8951-ec90932d1d30@chatgpt.com:443?path=%2FSiNAVM-SiNAVM-SiNAVM-SiNAVM&security=tls&encryption=none&insecure=0&host=sinavm2.soft10.ir&fp=chrome&type=ws&allowInsecure=0&sni=sinavm2.soft10.ir#🔥Join+Telegram:@Farah_VPN🟣",
-    "ping": 1033.7,
-    "real_successes": 2,
+    "uri": "vless://7967bf59-57e3-4cde-9898-527b0fe60022@27.50.49.7:8443?security=tls&type=ws&path=%2Fdula%3FTelegram-WangCai2&host=speed.dulacloud.store&sni=speed.dulacloud.store&fp=chrome#hamedp71%3A%3A%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F",
+    "ping": 1429.9,
+    "real_successes": 3,
     "real_attempts": 3,
-    "real_success_rate": 0.6666666666666666,
-    "score": 1016.66,
-    "endpoint": "chatgpt.com:443",
-    "ip": "chatgpt.com"
+    "real_success_rate": 1.0,
+    "score": 1520.0,
+    "endpoint": "27.50.49.7:8443",
+    "ip": "27.50.49.7"
+  },
+  {
+    "rank": 7,
+    "protocol": "VLESS-TLS",
+    "uri": "vless://7967bf59-57e3-4cde-9898-527b0fe60022@5.10.215.7:8443?path=%2Fdula%3FTelegram-WangCai2fp%3Dchrome&security=tls&encryption=none&insecure=0&host=speed.dulacloud.store&type=ws&allowInsecure=0&sni=speed.dulacloud.store#🔥Join+Telegram:@Farah_VPN🟣",
+    "ping": 1438.7,
+    "real_successes": 3,
+    "real_attempts": 3,
+    "real_success_rate": 1.0,
+    "score": 1520.0,
+    "endpoint": "5.10.215.7:8443",
+    "ip": "5.10.215.7"
+  },
+  {
+    "rank": 8,
+    "protocol": "VLESS-TLS",
+    "uri": "vless://7967bf59-57e3-4cde-9898-527b0fe60022@46.202.30.7:8443?path=%2Fdula%3FTelegram-WangCai2&security=tls&encryption=none&insecure=0&host=speed.dulacloud.store&fp=chrome&type=ws&allowInsecure=0&sni=speed.dulacloud.store#MT",
+    "ping": 1422.2,
+    "real_successes": 3,
+    "real_attempts": 3,
+    "real_success_rate": 1.0,
+    "score": 1475.0,
+    "endpoint": "46.202.30.7:8443",
+    "ip": "46.202.30.7"
   }
 ]

@@ -1,6 +1,8 @@
-1. score=1710.0 | ping=131.3ms | real=3/3 | protocol=VLESS-TLS | endpoint=202.37.33.80:443
-2. score=1710.0 | ping=136.5ms | real=3/3 | protocol=VLESS-TLS | endpoint=202.37.33.80:443
-3. score=1710.0 | ping=153.7ms | real=3/3 | protocol=VLESS-TLS | endpoint=104.26.12.54:443
-4. score=1710.0 | ping=153.8ms | real=3/3 | protocol=VLESS-TLS | endpoint=172.64.154.113:8443
-5. score=1445.0 | ping=1496.7ms | real=3/3 | protocol=VLESS-TLS | endpoint=104.17.70.206:8443
-6. score=1016.66 | ping=1033.7ms | real=2/3 | protocol=VLESS-TLS | endpoint=chatgpt.com:443
+1. score=1710.0 | ping=129.0ms | real=3/3 | protocol=VLESS-TLS | endpoint=202.37.33.80:443
+2. score=1710.0 | ping=135.3ms | real=3/3 | protocol=VLESS-TLS | endpoint=202.37.33.80:443
+3. score=1710.0 | ping=167.9ms | real=3/3 | protocol=VLESS-TLS | endpoint=172.64.154.113:8443
+4. score=1690.0 | ping=133.5ms | real=3/3 | protocol=VLESS-TLS | endpoint=172.64.154.211:443
+5. score=1690.0 | ping=159.9ms | real=3/3 | protocol=VLESS-TLS | endpoint=172.64.154.113:8443
+6. score=1520.0 | ping=1429.9ms | real=3/3 | protocol=VLESS-TLS | endpoint=27.50.49.7:8443
+7. score=1520.0 | ping=1438.7ms | real=3/3 | protocol=VLESS-TLS | endpoint=5.10.215.7:8443
+8. score=1475.0 | ping=1422.2ms | real=3/3 | protocol=VLESS-TLS | endpoint=46.202.30.7:8443
