@@ -1,62 +1,62 @@
 [
   {
     "rank": 1,
-    "protocol": "VLESS-TLS",
-    "uri": "vless://92bc3b48-60a2-4a2a-8146-9fc471cfe1f5@170.114.45.239:443?host=jkafhkak.jy.edus.lovie.me&path=%2Fpg%2Flzy1258-5675ea7a3f631ef6&security=tls&sni=jkafhkak.jy.edus.lovie.me&type=ws#vless-2152773146",
-    "ping": 102.6,
+    "protocol": "VLESS-REALITY",
+    "uri": "vless://055a1ce8-2a16-4a0d-a2c2-22826c9b2413@47.253.226.114:443?flow=xtls-rprx-vision&fp=firefox&host=--v2raynplus--v2raynplus--v2raynplus--&pbk=Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc&security=reality&sni=www.cloudflare.com&type=tcp#vless-2150223049",
+    "ping": 32.6,
     "real_successes": 3,
     "real_attempts": 3,
     "real_success_rate": 1.0,
-    "score": 1740.0,
-    "endpoint": "170.114.45.239:443",
-    "ip": "170.114.45.239"
+    "score": 1840.0,
+    "endpoint": "47.253.226.114:443",
+    "ip": "47.253.226.114"
   },
   {
     "rank": 2,
-    "protocol": "SS",
-    "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.107.226.140:19999#ᴛᴇʟᴇɢʀᴀᴍ",
-    "ping": 24.8,
+    "protocol": "VLESS-TLS",
+    "uri": "vless://92bc3b48-60a2-4a2a-8146-9fc471cfe1f5@104.16.117.43:443?host=jkafhkak.jy.edus.lovie.me&path=%2Fpg%2Flzy1258-5675ea7a3f631ef6&security=tls&sni=jkafhkak.jy.edus.lovie.me&type=ws#vless-2152212179",
+    "ping": 71.1,
     "real_successes": 3,
     "real_attempts": 3,
     "real_success_rate": 1.0,
-    "score": 1725.0,
-    "endpoint": "38.107.226.140:19999",
-    "ip": "38.107.226.140"
+    "score": 1760.0,
+    "endpoint": "104.16.117.43:443",
+    "ip": "104.16.117.43"
   },
   {
     "rank": 3,
-    "protocol": "SS",
-    "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.86.51.18:19999#shadowsocks-1875022945",
-    "ping": 25.2,
+    "protocol": "VLESS-TLS",
+    "uri": "vless://92bc3b48-60a2-4a2a-8146-9fc471cfe1f5@104.16.79.73:443?fp=chrome&host=jkafhkak.jy.edus.lovie.me&path=%2Fpg%2Flzy1258-5675ea7a3f631ef6&security=tls&sni=jkafhkak.jy.edus.lovie.me&type=ws#vless-2152876295",
+    "ping": 72.4,
     "real_successes": 3,
     "real_attempts": 3,
     "real_success_rate": 1.0,
-    "score": 1725.0,
-    "endpoint": "45.86.51.18:19999",
-    "ip": "45.86.51.18"
+    "score": 1760.0,
+    "endpoint": "104.16.79.73:443",
+    "ip": "104.16.79.73"
   },
   {
     "rank": 4,
     "protocol": "SS",
-    "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.230.230.18:19999#shadowsocks-1875023016",
-    "ping": 26.1,
+    "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpIMTJwQUFKWUw@108.181.133.138:443#shadowsocks-2072360305",
+    "ping": 35.4,
     "real_successes": 3,
     "real_attempts": 3,
     "real_success_rate": 1.0,
     "score": 1725.0,
-    "endpoint": "185.230.230.18:19999",
-    "ip": "185.230.230.18"
+    "endpoint": "108.181.133.138:443",
+    "ip": "108.181.133.138"
   },
   {
     "rank": 5,
-    "protocol": "SS",
-    "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.38.72:19999#shadowsocks-1959020487",
-    "ping": 26.3,
+    "protocol": "VLESS",
+    "uri": "vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@13.227.65.121:80?host=d18hybc8il36ui.cloudfront.net&path=%2Fzaya&security=none&type=ws#vless-2152149786",
+    "ping": 1112.8,
     "real_successes": 3,
     "real_attempts": 3,
     "real_success_rate": 1.0,
-    "score": 1725.0,
-    "endpoint": "172.111.38.72:19999",
-    "ip": "172.111.38.72"
+    "score": 1500.0,
+    "endpoint": "13.227.65.121:80",
+    "ip": "13.227.65.121"
   }
 ]
