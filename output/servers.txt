@@ -1,10 +1,7 @@
-1. score=1710.0 | ping=137.9ms | real=3/3 | protocol=VLESS-TLS | endpoint=46.202.30.193:443
-2. score=1710.0 | ping=150.7ms | real=3/3 | protocol=VLESS-TLS | endpoint=45.135.235.255:443
-3. score=1710.0 | ping=162.7ms | real=3/3 | protocol=VLESS-TLS | endpoint=31.43.179.0:443
-4. score=1690.0 | ping=150.8ms | real=3/3 | protocol=VLESS-TLS | endpoint=45.135.235.255:443
-5. score=1650.0 | ping=206.9ms | real=3/3 | protocol=VLESS-TLS | endpoint=188.164.248.143:443
-6. score=1620.0 | ping=184.7ms | real=3/3 | protocol=TROJAN | endpoint=190.93.246.83:443
-7. score=1595.0 | ping=181.1ms | real=3/3 | protocol=VLESS-TLS | endpoint=46.202.30.193:443
-8. score=1560.0 | ping=182.3ms | real=3/3 | protocol=VLESS-TLS | endpoint=31.43.179.0:443
-9. score=1528.75 | ping=169.6ms | real=3/3 | protocol=TROJAN | endpoint=190.93.246.83:443
-10. score=1400.0 | ping=1356.8ms | real=3/3 | protocol=VLESS | endpoint=172.67.75.172:8080
+1. score=1725.0 | ping=31.9ms | real=3/3 | protocol=SS | endpoint=185.230.230.18:19999
+2. score=1725.0 | ping=32.0ms | real=3/3 | protocol=SS | endpoint=45.86.51.18:19999
+3. score=1725.0 | ping=40.0ms | real=3/3 | protocol=SS | endpoint=135.148.42.13:8388
+4. score=1630.0 | ping=267.3ms | real=3/3 | protocol=VLESS-TLS | endpoint=188.164.248.143:443
+5. score=1630.0 | ping=277.2ms | real=3/3 | protocol=VLESS-TLS | endpoint=104.17.145.145:443
+6. score=1500.0 | ping=1061.3ms | real=3/3 | protocol=VLESS | endpoint=170.114.46.6:80
+7. score=1420.0 | ping=952.1ms | real=3/3 | protocol=VLESS-TLS | endpoint=104.17.145.145:2083
