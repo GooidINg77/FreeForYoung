@@ -8,10 +8,8 @@
 #check-url-via-proxy: https://cp.cloudflare.com/generate_204
 #proxy-ping-mode: keepalive
 #ping-result: time
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.230.230.18:19999#shadowsocks-1875023016?serverDescription=RnJlZUZvcllvdW5nIFNTIDAxIMK3IDMybXM=
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.86.51.18:19999#shadowsocks-1875022945?serverDescription=RnJlZUZvcllvdW5nIFNTIDAyIMK3IDMybXM=
-ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@135.148.42.13:8388#shadowsocks-2049963430?serverDescription=RnJlZUZvcllvdW5nIFNTIDAzIMK3IDQwbXM=
-vless://49788819-8727-41dc-8b9d-221e45e8ef3c@188.164.248.143:443?fp=firefox&host=youtube-user1980ai.894565.xyz&path=%2Fyoutube-user1980ai&security=tls&sni=youtube-user1980ai.894565.xyz&type=ws#vless-2159042319?serverDescription=RnJlZUZvcllvdW5nIFRMUyAwNCDCtyAyNjdtcw==
-vless://49788819-8727-41dc-8b9d-221e45e8ef3c@104.17.145.145:443?fp=chrome&host=youtube-user1980ai.894565.xyz&path=%2Fyoutube-user1980ai&security=tls&sni=youtube-user1980ai.894565.xyz&type=ws#vless-2159859853?serverDescription=RnJlZUZvcllvdW5nIFRMUyAwNSDCtyAyNzdtcw==
-vless://cac6ec8f-99f0-44c5-814f-2f3f65e4db74@170.114.46.6:80?fp=unsafe&host=speed.dulacloud.store&path=%2Fdula&security=none&sni=speed.dulacloud.store&type=ws#vless-2165665853?serverDescription=RnJlZUZvcllvdW5nIFZMRVNTIDA2IMK3IDEwNjFtcw==
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.145.145:2083?path=%2F&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=ios&type=ws&allowInsecure=0&sni=site.check-looks.space#hamedp71%3A%3A%F0%9F%87%A9%F0%9F%87%AA?serverDescription=RnJlZUZvcllvdW5nIFRMUyAwNyDCtyA5NTJtcw==
+vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.216:23576?flow=xtls-rprx-vision&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&security=reality&sni=fuck.rkn&type=tcp#vless-2163042293?serverDescription=RnJlZUZvcllvdW5nIFJFQUxJVFkgMDEgwrcgNjZtcw==
+vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.219:23576?flow=xtls-rprx-vision&fp=random&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&security=reality&sni=fuck.rkn&type=tcp#vless-1853341339?serverDescription=RnJlZUZvcllvdW5nIFJFQUxJVFkgMDIgwrcgNTZtcw==
+vless://49788819-8727-41dc-8b9d-221e45e8ef3c@188.114.98.0:443?alpn=http%2F1.1&fp=chrome&host=youtube-user1980ai.894565.xyz&path=%2Fyoutube-user1980ai&security=tls&sni=youtube-user1980ai.894565.xyz&type=ws#vless-2165658386?serverDescription=RnJlZUZvcllvdW5nIFRMUyAwMyDCtyAzNjJtcw==
+vless://376a3c7f-f765-403d-ab16-b8ff7fed1f1a@aisplay.ais.co.th:80?host=d37bawnvqx75hf.cloudfront.net&path=%2Fyay&security=none&sni=aisplay.ais.co.th&type=ws#vless-2169036132?serverDescription=RnJlZUZvcllvdW5nIFZMRVNTIDA0IMK3IDk3Mm1z
+vless://12a4595e-70f1-4bbe-8ae8-eae3363c4891@aisplay.ais.co.th:80?host=dz1wsoabehhmc.cloudfront.net&path=%2Fggf&security=none&sni=aisplay.ais.co.th&type=ws#vless-2169036142?serverDescription=RnJlZUZvcllvdW5nIFZMRVNTIDA1IMK3IDk3Mm1z

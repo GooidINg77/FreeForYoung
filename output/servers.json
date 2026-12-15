@@ -1,86 +1,62 @@
 [
   {
     "rank": 1,
-    "protocol": "SS",
-    "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.230.230.18:19999#shadowsocks-1875023016",
-    "ping": 31.9,
+    "protocol": "VLESS-REALITY",
+    "uri": "vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.216:23576?flow=xtls-rprx-vision&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&security=reality&sni=fuck.rkn&type=tcp#vless-2163042293",
+    "ping": 66.1,
     "real_successes": 3,
     "real_attempts": 3,
     "real_success_rate": 1.0,
-    "score": 1725.0,
-    "endpoint": "185.230.230.18:19999",
-    "ip": "185.230.230.18"
+    "score": 1820.0,
+    "endpoint": "15.204.97.216:23576",
+    "ip": "15.204.97.216"
   },
   {
     "rank": 2,
-    "protocol": "SS",
-    "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.86.51.18:19999#shadowsocks-1875022945",
-    "ping": 32.0,
+    "protocol": "VLESS-REALITY",
+    "uri": "vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.219:23576?flow=xtls-rprx-vision&fp=random&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&security=reality&sni=fuck.rkn&type=tcp#vless-1853341339",
+    "ping": 56.5,
     "real_successes": 3,
     "real_attempts": 3,
     "real_success_rate": 1.0,
-    "score": 1725.0,
-    "endpoint": "45.86.51.18:19999",
-    "ip": "45.86.51.18"
+    "score": 1783.33,
+    "endpoint": "15.204.97.219:23576",
+    "ip": "15.204.97.219"
   },
   {
     "rank": 3,
-    "protocol": "SS",
-    "uri": "ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@135.148.42.13:8388#shadowsocks-2049963430",
-    "ping": 40.0,
+    "protocol": "VLESS-TLS",
+    "uri": "vless://49788819-8727-41dc-8b9d-221e45e8ef3c@188.114.98.0:443?alpn=http%2F1.1&fp=chrome&host=youtube-user1980ai.894565.xyz&path=%2Fyoutube-user1980ai&security=tls&sni=youtube-user1980ai.894565.xyz&type=ws#vless-2165658386",
+    "ping": 361.5,
     "real_successes": 3,
     "real_attempts": 3,
     "real_success_rate": 1.0,
-    "score": 1725.0,
-    "endpoint": "135.148.42.13:8388",
-    "ip": "135.148.42.13"
+    "score": 1545.0,
+    "endpoint": "188.114.98.0:443",
+    "ip": "188.114.98.0"
   },
   {
     "rank": 4,
-    "protocol": "VLESS-TLS",
-    "uri": "vless://49788819-8727-41dc-8b9d-221e45e8ef3c@188.164.248.143:443?fp=firefox&host=youtube-user1980ai.894565.xyz&path=%2Fyoutube-user1980ai&security=tls&sni=youtube-user1980ai.894565.xyz&type=ws#vless-2159042319",
-    "ping": 267.3,
+    "protocol": "VLESS",
+    "uri": "vless://376a3c7f-f765-403d-ab16-b8ff7fed1f1a@aisplay.ais.co.th:80?host=d37bawnvqx75hf.cloudfront.net&path=%2Fyay&security=none&sni=aisplay.ais.co.th&type=ws#vless-2169036132",
+    "ping": 971.7,
     "real_successes": 3,
     "real_attempts": 3,
     "real_success_rate": 1.0,
-    "score": 1630.0,
-    "endpoint": "188.164.248.143:443",
-    "ip": "188.164.248.143"
+    "score": 1455.0,
+    "endpoint": "aisplay.ais.co.th:80",
+    "ip": "aisplay.ais.co.th"
   },
   {
     "rank": 5,
-    "protocol": "VLESS-TLS",
-    "uri": "vless://49788819-8727-41dc-8b9d-221e45e8ef3c@104.17.145.145:443?fp=chrome&host=youtube-user1980ai.894565.xyz&path=%2Fyoutube-user1980ai&security=tls&sni=youtube-user1980ai.894565.xyz&type=ws#vless-2159859853",
-    "ping": 277.2,
-    "real_successes": 3,
-    "real_attempts": 3,
-    "real_success_rate": 1.0,
-    "score": 1630.0,
-    "endpoint": "104.17.145.145:443",
-    "ip": "104.17.145.145"
-  },
-  {
-    "rank": 6,
     "protocol": "VLESS",
-    "uri": "vless://cac6ec8f-99f0-44c5-814f-2f3f65e4db74@170.114.46.6:80?fp=unsafe&host=speed.dulacloud.store&path=%2Fdula&security=none&sni=speed.dulacloud.store&type=ws#vless-2165665853",
-    "ping": 1061.3,
+    "uri": "vless://12a4595e-70f1-4bbe-8ae8-eae3363c4891@aisplay.ais.co.th:80?host=dz1wsoabehhmc.cloudfront.net&path=%2Fggf&security=none&sni=aisplay.ais.co.th&type=ws#vless-2169036142",
+    "ping": 972.5,
     "real_successes": 3,
     "real_attempts": 3,
     "real_success_rate": 1.0,
-    "score": 1500.0,
-    "endpoint": "170.114.46.6:80",
-    "ip": "170.114.46.6"
-  },
-  {
-    "rank": 7,
-    "protocol": "VLESS-TLS",
-    "uri": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.145.145:2083?path=%2F&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=ios&type=ws&allowInsecure=0&sni=site.check-looks.space#hamedp71%3A%3A%F0%9F%87%A9%F0%9F%87%AA",
-    "ping": 952.1,
-    "real_successes": 3,
-    "real_attempts": 3,
-    "real_success_rate": 1.0,
-    "score": 1420.0,
-    "endpoint": "104.17.145.145:2083",
-    "ip": "104.17.145.145"
+    "score": 1425.0,
+    "endpoint": "aisplay.ais.co.th:80",
+    "ip": "aisplay.ais.co.th"
   }
 ]
