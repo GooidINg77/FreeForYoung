@@ -1,5 +1,10 @@
-1. score=1820.0 | ping=66.1ms | real=3/3 | protocol=VLESS-REALITY | endpoint=15.204.97.216:23576
-2. score=1783.33 | ping=56.5ms | real=3/3 | protocol=VLESS-REALITY | endpoint=15.204.97.219:23576
-3. score=1545.0 | ping=361.5ms | real=3/3 | protocol=VLESS-TLS | endpoint=188.114.98.0:443
-4. score=1455.0 | ping=971.7ms | real=3/3 | protocol=VLESS | endpoint=aisplay.ais.co.th:80
-5. score=1425.0 | ping=972.5ms | real=3/3 | protocol=VLESS | endpoint=aisplay.ais.co.th:80
+1. score=1840.0 | ping=29.7ms | real=3/3 | protocol=VLESS-REALITY | endpoint=5.161.29.23:443
+2. score=1840.0 | ping=30.0ms | real=3/3 | protocol=VLESS-REALITY | endpoint=5.161.16.83:443
+3. score=1840.0 | ping=34.4ms | real=3/3 | protocol=VLESS-REALITY | endpoint=5.161.29.23:443
+4. score=1840.0 | ping=37.5ms | real=3/3 | protocol=VLESS-REALITY | endpoint=47.253.226.114:443
+5. score=1740.0 | ping=101.0ms | real=3/3 | protocol=VLESS-TLS | endpoint=172.64.67.206:2083
+6. score=1725.0 | ping=27.6ms | real=3/3 | protocol=SS | endpoint=185.230.230.18:19999
+7. score=1725.0 | ping=38.6ms | real=3/3 | protocol=SS | endpoint=135.148.42.13:8388
+8. score=1455.0 | ping=1109.8ms | real=3/3 | protocol=VLESS | endpoint=aisplay.ais.co.th:80
+9. score=1425.0 | ping=1044.5ms | real=3/3 | protocol=VLESS | endpoint=104.16.148.244:8080
+10. score=1425.0 | ping=1092.2ms | real=3/3 | protocol=VLESS | endpoint=104.24.196.20:8080
