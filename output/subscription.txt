@@ -8,13 +8,7 @@
 #check-url-via-proxy: https://cp.cloudflare.com/generate_204
 #proxy-ping-mode: keepalive
 #ping-result: time
-vless://cdb5ab76-8610-45d9-b22d-dbb351e2b135@5.161.29.23:443?flow=xtls-rprx-vision&fp=firefox&path=%2F&pbk=IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk&security=reality&sid=f79125b987dc2e81&sni=www.python.org&type=tcp#vless-2169490182?serverDescription=RnJlZUZvcllvdW5nIFJFQUxJVFkgMDEgwrcgMzBtcw==
-vless://d2147855-9cea-445e-9e04-16e29f5cdbdb@5.161.16.83:443?fp=firefox&pbk=LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4&security=reality&sid=bec997b2f7&sni=www.oracle.com&type=tcp#vless-2168969632?serverDescription=RnJlZUZvcllvdW5nIFJFQUxJVFkgMDIgwrcgMzBtcw==
-vless://cdb5ab76-8610-45d9-b22d-dbb351e2b135@5.161.29.23:443?flow=xtls-rprx-vision&fp=firefox&pbk=IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk&security=reality&sid=f79125b987dc2e81&sni=www.python.org&type=tcp#vless-2168967991?serverDescription=RnJlZUZvcllvdW5nIFJFQUxJVFkgMDMgwrcgMzRtcw==
-vless://055a1ce8-2a16-4a0d-a2c2-22826c9b2413@47.253.226.114:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&fp=chrome&security=reality&pbk=Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc&sid=#hamedp71%3A%3A%F0%9F%87%BA%F0%9F%87%B8?serverDescription=RnJlZUZvcllvdW5nIFJFQUxJVFkgMDQgwrcgMzhtcw==
-vless://1cb47241-7a0b-4c21-85b6-b4833772487c@172.64.67.206:2083?host=io2.nnnr.me&path=%2Ftrade%2Fbt%2Fstudent%2Fproxyip%3Dproxyip.sg.cmliussss.net&security=tls&sni=io2.nnnr.me&type=ws#vless-2170780264?serverDescription=RnJlZUZvcllvdW5nIFRMUyAwNSDCtyAxMDFtcw==
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.230.230.18:19999#shadowsocks-1875023016?serverDescription=RnJlZUZvcllvdW5nIFNTIDA2IMK3IDI4bXM=
-ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@135.148.42.13:8388#🔥Join+Telegram:@Farah_VPN🟣?serverDescription=RnJlZUZvcllvdW5nIFNTIDA3IMK3IDM5bXM=
-vless://32fd1872-8ab2-44b8-ea16-183924347c12@aisplay.ais.co.th:80?host=dqui7e5fwurxg.cloudfront.net&path=%2Fhag&security=none&sni=aisplay.ais.co.th&type=ws#vless-2145248474?serverDescription=RnJlZUZvcllvdW5nIFZMRVNTIDA4IMK3IDExMTBtcw==
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.16.148.244:8080?type=ws&host=free.nadun.store&path=/#hamedp71%3A%3A%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F?serverDescription=RnJlZUZvcllvdW5nIFZMRVNTIDA5IMK3IDEwNDRtcw==
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.24.196.20:8080?host=free.nadun.store&path=%2F&security=none&type=ws#vless-2155243311?serverDescription=RnJlZUZvcllvdW5nIFZMRVNTIDEwIMK3IDEwOTJtcw==
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.145.43:2083?path=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&insecure=0&host=site.check-looks.space&type=ws&allowInsecure=0&sni=site.check-looks.space#US?serverDescription=RnJlZUZvcllvdW5nIFRMUyAwMSDCtyA4NTdtcw==
+vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.20.69:8080?fp=unsafe&host=free.nadun.store&path=%2F&security=none&type=ws#vless-2172048703?serverDescription=RnJlZUZvcllvdW5nIFZMRVNTIDAyIMK3IDk3NG1z
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.16.7.70:2083?encryption=none&security=tls&sni=site.check-looks.space&type=ws&host=site.check-looks.space&path=%2F&fp=qq#hamedp71%3A%3A%F0%9F%87%A9%F0%9F%87%AA?serverDescription=RnJlZUZvcllvdW5nIFRMUyAwMyDCtyA3MzZtcw==
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@185.193.30.94:2083?path=/&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#@ConfigV2RayNG?serverDescription=RnJlZUZvcllvdW5nIFRMUyAwNCDCtyA3NjNtcw==
