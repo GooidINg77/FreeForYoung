@@ -8,21 +8,11 @@
 #check-url-via-proxy: https://cp.cloudflare.com/generate_204
 #proxy-ping-mode: keepalive
 #ping-result: time
-vless://d2147855-9cea-445e-9e04-16e29f5cdbdb@5.161.16.83:443?security=reality&type=tcp&sni=www.oracle.com&fp=random&sid=bec997b2f7&pbk=LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4#hamedp71%3A%3A%F0%9F%87%BA%F0%9F%87%B8?serverDescription=RnJlZUZvcllvdW5nIFJFQUxJVFkgMDEgwrcgNTJtcw==
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.107.226.37:19999#🔥Join+Telegram:@Farah_VPN🟣?serverDescription=RnJlZUZvcllvdW5nIFNTIDAyIMK3IDM2bXM=
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@67.220.95.43:19999#shadowsocks-2179486746?serverDescription=RnJlZUZvcllvdW5nIFNTIDAzIMK3IDM4bXM=
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.38.45:19999#hamedp71%3A%3A%F0%9F%87%BA%F0%9F%87%B8?serverDescription=RnJlZUZvcllvdW5nIFNTIDA0IMK3IDM5bXM=
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.107.226.107:19999#🇺🇸?serverDescription=RnJlZUZvcllvdW5nIFNTIDA1IMK3IDM5bXM=
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.107.226.88:19999#US?serverDescription=RnJlZUZvcllvdW5nIFNTIDA2IMK3IDQybXM=
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@142.202.49.108:19999#🔥Join+Telegram:@Farah_VPN🟣?serverDescription=RnJlZUZvcllvdW5nIFNTIDA3IMK3IDQybXM=
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.38.211:19999#US?serverDescription=RnJlZUZvcllvdW5nIFNTIDA4IMK3IDQzbXM=
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.107.226.111:19999#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20645370?serverDescription=RnJlZUZvcllvdW5nIFNTIDA5IMK3IDQzbXM=
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.107.226.133:19999#shadowsocks-2186688435?serverDescription=RnJlZUZvcllvdW5nIFNTIDEwIMK3IDQzbXM=
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@142.202.49.80:19999#🔥Join+Telegram:@Farah_VPN🟣?serverDescription=RnJlZUZvcllvdW5nIFNTIDExIMK3IDQ2bXM=
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.176.239:19999#shadowsocks-2178649217?serverDescription=RnJlZUZvcllvdW5nIFNTIDEyIMK3IDQ5bXM=
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@169.197.141.65:19999#🇺🇸?serverDescription=RnJlZUZvcllvdW5nIFNTIDEzIMK3IDY2bXM=
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.107.226.17:19999#hamedp71%3A%3A%F0%9F%87%BA%F0%9F%87%B8?serverDescription=RnJlZUZvcllvdW5nIFNTIDE0IMK3IDYxbXM=
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.91.100.77:19999#@V2rayNPVTConfig?serverDescription=RnJlZUZvcllvdW5nIFNTIDE1IMK3IDczbXM=
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@169.197.141.193:19999#shadowsocks-2185170141?serverDescription=RnJlZUZvcllvdW5nIFNTIDE2IMK3IDYwbXM=
-vless://1c5c61e1-af38-4424-a445-fe0f607de15c@aisplay.ais.co.th:80?sni=aisplay.ais.co.th&type=ws&host=ds6fb3q8fg3nh.cloudfront.net&path=/put#US?serverDescription=RnJlZUZvcllvdW5nIFZMRVNTIDE3IMK3IDEzODBtcw==
-vless://376a3c7f-f765-403d-ab16-b8ff7fed1f1a@aisplay.ais.co.th:80?host=d37bawnvqx75hf.cloudfront.net&path=%2Fyay&security=none&type=ws#vless-2165026346?serverDescription=RnJlZUZvcllvdW5nIFZMRVNTIDE4IMK3IDEzMzFtcw==
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.182.9:19999#shadowsocks-2174233269?serverDescription=RnJlZUZvcllvdW5nIFNTIDAxIMK3IDY4bXM=
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.68.134.131:19999#shadowsocks-2174909821?serverDescription=RnJlZUZvcllvdW5nIFNTIDAyIMK3IDc1bXM=
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?path=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D2560&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=qq&type=ws&allowInsecure=0&sni=site.check-looks.space#🔥Join+Telegram:@Farah_VPN🟣?serverDescription=RnJlZUZvcllvdW5nIFRMUyAwMyDCtyA4MjJtcw==
+vless://376a3c7f-f765-403d-ab16-b8ff7fed1f1a@aisplay.ais.co.th:80?host=d37bawnvqx75hf.cloudfront.net&path=%2Fyay&security=none&type=ws#vless-2165026346?serverDescription=RnJlZUZvcllvdW5nIFZMRVNTIDA0IMK3IDEwMDVtcw==
+trojan://SvCfTrojanbcdd0a945ddc@188.114.98.0:443?alpn=http/1.1&fp=chrome&host=proxy.csctvawtfagent.com&path=/trojan-cf&security=tls&sni=proxy.csctvawtfagent.com&type=ws#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20166493?serverDescription=RnJlZUZvcllvdW5nIFRST0pBTiAwNSDCtyA5NjZtcw==
+vless://1c5c61e1-af38-4424-a445-fe0f607de15c@aisplay.ais.co.th:80?sni=aisplay.ais.co.th&type=ws&host=ds6fb3q8fg3nh.cloudfront.net&path=/put#hamedp71%3A%3A%F0%9F%87%B9%F0%9F%87%AD?serverDescription=RnJlZUZvcllvdW5nIFZMRVNTIDA2IMK3IDk5NG1z
+vless://b538377e-c372-414d-bd02-becfed21852f@185.16.110.62:443?path=/usiHjIz&security=tls&encryption=none&insecure=0&host=shazam.wbciran.com&fp=chrome&type=ws&allowInsecure=0&sni=shazam.wbciran.com#hamedp71%3A%3A%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F?serverDescription=RnJlZUZvcllvdW5nIFRMUyAwNyDCtyAxMzM4bXM=
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@188.114.97.6:443?alpn=http%2F1.1&host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws&fp=ios#hamedp71%3A%3A%F0%9F%87%AF%F0%9F%87%B5?serverDescription=RnJlZUZvcllvdW5nIFRMUyAwOCDCtyAxNDkybXM=
