@@ -8,8 +8,5 @@
 #check-url-via-proxy: https://cp.cloudflare.com/generate_204
 #proxy-ping-mode: keepalive
 #ping-result: time
-vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.216:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn#Telegram?serverDescription=RnJlZUZvcllvdW5nIFJFQUxJVFkgMDEgwrcgNTNtcw==
-vless://535dc4e2-6a46-423e-9dd8-256fbd31d1c6@54.148.89.32:443?path=/Cpanel/Api/Logs/key=qy790m4udxr3zizd2jr4b3wit3n2cvwa7oqpyvn4a43sojmxeggxy1s1m0x1si60&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws27-a0b2.ir-learn.com#🇺🇸?serverDescription=RnJlZUZvcllvdW5nIFRMUyAwMiDCtyA0M21z
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@15.204.106.167:19999#shadowsocks-2233461746?serverDescription=RnJlZUZvcllvdW5nIFNTIDAzIMK3IDQ0bXM=
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@15.204.106.100:19999#US?serverDescription=RnJlZUZvcllvdW5nIFNTIDA0IMK3IDQ2bXM=
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@15.204.107.31:19999#shadowsocks-2217880062?serverDescription=RnJlZUZvcllvdW5nIFNTIDA1IMK3IDQ2bXM=
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?path=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#Telegram?serverDescription=RnJlZUZvcllvdW5nIFRMUyAwMSDCtyAxMTc5bXM=
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?security=tls&alpn=http/1.1&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#🔥Join+Telegram:@Farah_VPN🟣?serverDescription=RnJlZUZvcllvdW5nIFRMUyAwMiDCtyAxMjI1bXM=

@@ -1,5 +1,2 @@
-1. score=1820.0 | ping=53.0ms | real=3/3 | protocol=VLESS-REALITY | endpoint=15.204.97.216:23576
-2. score=1780.0 | ping=42.8ms | real=3/3 | protocol=VLESS-TLS | endpoint=54.148.89.32:443
-3. score=1725.0 | ping=44.3ms | real=3/3 | protocol=SS | endpoint=15.204.106.167:19999
-4. score=1725.0 | ping=46.0ms | real=3/3 | protocol=SS | endpoint=15.204.106.100:19999
-5. score=1725.0 | ping=46.5ms | real=3/3 | protocol=SS | endpoint=15.204.107.31:19999
+1. score=1500.0 | ping=1178.6ms | real=3/3 | protocol=VLESS-TLS | endpoint=188.114.97.6:2083
+2. score=1475.0 | ping=1225.4ms | real=3/3 | protocol=VLESS-TLS | endpoint=188.114.97.6:2083
